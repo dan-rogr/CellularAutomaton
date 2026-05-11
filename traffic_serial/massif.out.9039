@@ -1,0 +1,71 @@
+desc: (none)
+cmd: ./traffic_serial_massif
+time_unit: i
+#-----------
+snapshot=0
+#-----------
+time=0
+mem_heap_B=0
+mem_heap_extra_B=0
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=1
+#-----------
+time=154424
+mem_heap_B=80000000
+mem_heap_extra_B=3016
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=2
+#-----------
+time=154462
+mem_heap_B=160000000
+mem_heap_extra_B=6032
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=3
+#-----------
+time=1057346442405
+mem_heap_B=160001024
+mem_heap_extra_B=6040
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=4
+#-----------
+time=1057346462968
+mem_heap_B=160001024
+mem_heap_extra_B=6040
+mem_stacks_B=0
+heap_tree=peak
+n3: 160001024 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n0: 80000000 0x10923E: main (main.c:13)
+ n0: 80000000 0x10924C: main (main.c:14)
+ n0: 1024 in 1 place, below massif's threshold (1.00%)
+#-----------
+snapshot=5
+#-----------
+time=1057346462968
+mem_heap_B=80001024
+mem_heap_extra_B=3024
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=6
+#-----------
+time=1057346462999
+mem_heap_B=1024
+mem_heap_extra_B=8
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=7
+#-----------
+time=1057346465952
+mem_heap_B=0
+mem_heap_extra_B=0
+mem_stacks_B=0
+heap_tree=empty
